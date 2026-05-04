@@ -1,0 +1,14 @@
+
+if SHIELD_COCO_CCINO_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "coco_ccino"
+
+endif
+
+if SHIELD_COCO_CCINO_LEFT || SHIELD_COCO_CCINO_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif

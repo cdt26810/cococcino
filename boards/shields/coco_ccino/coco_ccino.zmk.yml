@@ -1,0 +1,14 @@
+
+file_format: "1"
+id: coco_ccino
+name: coco_ccino
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
+siblings:
+  - coco_ccino_left
+  - coco_ccino_right

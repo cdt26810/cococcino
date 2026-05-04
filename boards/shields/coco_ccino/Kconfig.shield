@@ -1,0 +1,4 @@
+config SHIELD_COCO_CCINO_LEFT
+    def_bool $(shields_list_contains,coco_ccino_left)
+config SHIELD_COCO_CCINO_RIGHT
+    def_bool $(shields_list_contains,coco_ccino_right)
